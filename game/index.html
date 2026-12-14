@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ASHEN RELAY — Turn-Based Tactics of the Beacon Wardens</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="flame">▲</span>
+    <div>
+      <h1>ASHEN RELAY</h1>
+      <p class="tag">Turn-based tactics · 8 classes · 8 stations · 7 terrains · 8 abilities — hold every beacon against the Cinder Legion.</p>
+    </div>
+  </div>
+  <div class="headmeta">
+    <div id="mapLabel">Map 1 / 8</div>
+    <div id="goalLabel">Goal: rout the Legion</div>
+  </div>
+</header>
+<main>
+  <section class="boardwrap">
+    <canvas id="board" width="806" height="682"></canvas>
+    <div id="banner"></div>
+    <p class="controls">Click a Warden → click a blue tile to move → hover a foe for the forecast → click twice to strike.
+    Buttons: ability ✦, Wait (W), End Phase (Enter). Esc cancels · M mutes. Hills +1 DEF · Forest +1 DEF/+20 avoid · Fort +2 DEF &amp; heals · Lava burns for 3.</p>
+  </section>
+  <aside>
+    <h2 id="turnLabel">Turn 1 — WARDENS' PHASE</h2>
+    <div class="label">Turn order — acting side first, HP on every chip</div>
+    <div id="order"></div>
+    <div id="unitCard" class="card"></div>
+    <div id="actions"></div>
+    <div id="forecast" class="card forecast"></div>
+    <div class="label">Battle log</div>
+    <div id="log"></div>
+  </aside>
+</main>
+<div id="overlay" class="hidden"><div id="overlayCard"></div></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
